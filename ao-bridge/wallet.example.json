@@ -1,0 +1,11 @@
+{
+  "kty": "RSA",
+  "e": "AQAB",
+  "n": "placeholder-n",
+  "d": "placeholder-d",
+  "p": "placeholder-p",
+  "q": "placeholder-q",
+  "dp": "placeholder-dp",
+  "dq": "placeholder-dq",
+  "qi": "placeholder-qi"
+}

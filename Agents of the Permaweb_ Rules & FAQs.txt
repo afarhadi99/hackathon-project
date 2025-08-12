@@ -1,0 +1,346 @@
+﻿AGENTS OF THE PERMAWEB: THE AO AUTONOMOUS AGENTS HACKATHON
+Official Rules and Code of Conduct
+QUICK FACTS
+What: Build autonomous AI agents on AO's decentralized network
+When: August 11 - September 2, 2025 (3+ weeks)
+Registration: June 30 - August 7, 2025
+Demo Day: September 5, 2025 (Virtual)
+Prizes: $43,600 total prize pool (including sponsor bonuses)
+Team Size: 1-5 members
+✍️ APPLY TO HACK HERE
+⏰ Key Deadline: Registration closes August 7
+WHAT YOU'LL BUILD
+An agent is any program that, once configured, can take action on behalf of a user - from simple automated processes to complex AI-powered systems.
+Why AO agents are powerful:
+* Execute autonomously without centralized servers
+* Store data permanently on Arweave
+* Interact through message passing
+* Provide verifiable, transparent operations
+* Run perpetually on the Permaweb
+PRIZES AND TRACKS
+$43,600 Total Prize Pool
+Main Prizes (USD value): 
+🥇Grand Prize: $25,000 in $AR tokens (best overall project across all tracks)
+🏅Track Winners: $2,500 each in $AR tokens (one winner per track, 4 total)
+👥Community Choice: $1,500 in $AR tokens
+📚Best Documentation: $1,250 in $AR tokens
+⚡Most Practical Use Case: $1,250 in $AR tokens
+Optional Sponsor Bonuses: 
+
+🆕AstroUSD: $500 USDA tokens per track for best USDA integration (4 bonuses available)
+
+🆕Apus Network: Additional APUS tokens for projects with Apus SDK integration + AI inference call:
+* Grand Prize winner: +$1,000 in APUS tokens
+* Track winners: +$200 in APUS tokens each
+* Community Choice, Best Documentation, Most Practical: +$100 in APUS tokens each
+🆕RandAO: $500 RandAO Bonus for Best Use of Randomness (one bonus across all tracks)
+Choose Your Track:
+1. Practical Utility Agents - Automation in a financial context, data collection, content moderation
+2. Multi-Agent Systems - Collaborative ecosystems using message-passing
+3. AI-Enhanced Applications - Recommendation systems, personalization, NLP interfaces
+4. Agent Infrastructure - Development tools, testing environments, monitoring
+IMPORTANT DATES
+* June 30: Registration opens
+* August 7: Registration closes
+* August 11: Hackathon begins
+* August 11: Team Formation Session
+* August 19: Workshop 1 - "Building Your First AO Agent"
+* August 26: Workshop 2 - "Multi-Agent Systems Deep Dive"
+* August 28: Workshop 3 - "AI Integration Best Practices"
+* September 2: Submissions due (11:59 PM UTC)
+* September 5: Demo Day & winners announced
+HOW TO PARTICIPATE
+1. Register
+Link: https://lu.ma/go6pt5yn
+Deadline: August 7, 2025
+Required: Complete registration + join Discord
+2. Build Your Agent
+Duration: August 11 - September 2 (3+ weeks)
+Requirements:
+* Built on AO protocol using message-passing
+* Runs autonomously for 72+ hours
+* Stores data permanently on Arweave
+* Solves real-world problems
+* Open source with documentation
+3. Submit Your Project
+Deadline: September 2, 11:59 PM UTC
+Required:
+* GitHub repository with full documentation
+* Working agent deployed on AO Mainnet
+* 3-minute demo video (YouTube/Vimeo)
+* Technical writeup (1,000-2,500 words)
+Submit at: https://discord.gg/nD3zck3Pgk
+LEARNING AND SUPPORT
+Live Workshops (During Hackathon)
+* August 19: "Building Your First AO Agent"
+* August 26: "Multi-Agent Systems Deep Dive"
+* August 28: "AI Integration Best Practices"
+Resources Available
+* AO Mainnet and Legacynet access
+* HyperBEAM documentation and setup guides
+* AOLearn machine learning framework
+* AstroUSD integration guides and test tokens
+* Apus Network SDK and integration guides
+* RandAO RNG integration documentation
+* Starter templates and example code
+* Office hours with AO developers
+* AO Discord community: https://discord.gg/nD3zck3Pgk
+* AstroUSD Discord: https://discord.gg/QSn24QU4UE (for test USDA tokens if of interest)
+JUDGING
+Judges: 3 technical experts + 2 community representatives
+Demo Day: Top 12-15 projects present (3 min + 2 min Q&A)
+Scoring:
+* Practical Utility (30%) - Real-world usefulness
+* Technical Implementation (25%) - Code quality and architecture
+* Autonomy (20%) - Independent operation capability
+* User Experience (15%) - Ease of interaction
+* Innovation (10%) - Originality and creativity
+AstroUSD Bonus Criteria:
+* Creative use of USDA for stable agent economics
+* Cross-chain functionality or DeFi integration
+* Sustainable economic models
+Apus Network Bonus Criteria:
+* Integration of Apus Network SDK
+* Demonstration of at least one real AI inference call using the SDK
+RandAO Bonus Criteria:
+* Creative and meaningful use of randomness in agent behavior
+* Implementation of RandAO's decentralized RNG (encouraged but not required)
+Timeline: Sept 3-4 (review) → Sept 4 (scoring) → Sept 5 (presentations)
+ELIGIBILITY AND TEAMS
+Who Can Join 
+✅ Age: 18+ (or parental consent if under 18)
+✅ Background: Students, professionals, enthusiasts welcome
+✅ Teams: 1-5 members (solo participation encouraged)
+✅ Location: Worldwide except sanctioned countries*
+*See Legal & Disclaimers section for complete geographic restrictions
+❌ Not eligible for prizes: Employees, contractors, and immediate family members of Forward Research Inc. and affiliated entities are not eligible to participate.
+Team Formation
+* Each member must register individually
+* Team changes not allowed after August 11
+* Team formation help available in Discord
+* Diverse skills encouraged (coding, design, project management)
+OFFICIAL RULES AND CODE OF CONDUCT
+Project Requirements
+* Original work created during hackathon (pre-existing projects not eligible for prizes)
+* Open source license required (MIT, Apache 2.0, GPL, etc.)
+* No copyright violations - properly attribute third-party code
+* Real-world utility - solve genuine problems, not just tech demos
+Professional Behavior & Code of Conduct
+Respectful Communication
+* Maintain respectful communication with all participants, organizers, judges, and sponsors
+* No discrimination, harassment, or bullying of any kind
+* Show professionalism in Discord and all team interactions
+* Respect privacy and confidentiality - do not share personal or sensitive information without permission
+Academic & Professional Integrity
+* No cheating or presenting others' work as your own
+* Do not update submissions after the deadline
+* Avoid inappropriate or offensive content that results in disqualification
+* Be aware of data protection regulations and handle user data responsibly
+Team Collaboration
+* Teams are encouraged to have diverse skills (coding, design, project management)
+* All team members must register individually and be eligible to participate
+* Team changes not allowed after August 11
+* Ensure your project aligns with the event theme and guidelines
+Intellectual Property
+* You retain full ownership of your IP
+* Your contribution must be original
+* Grant hackathon organizers right to showcase for promotion
+* Must properly attribute any third-party components
+Violations may result in disqualification from current and future events, not excluding further actions by organizers.
+TECHNICAL EXAMPLES
+Agent Scheduling with Cron
+AO provides cron-like scheduling for autonomous operation through command-line setup and message handlers:
+Note: The first code block below is for running on the aos CLI. For installation instructions, see: https://cookbook_ao.arweave.net/guides/aos/installing.html
+Setting up a cron process:
+# Spawn process with 5-minute cron interval
+aos [myProcess] --cron 5-minutes
+
+
+# Activate cron monitoring
+.monitor
+Handling cron messages:
+-- Handle cron messages for autonomous operation
+Handlers.add(
+    "CronTick", -- Handler name
+    Handlers.utils.hasMatchingTag("Action", "Cron"), -- Pattern to identify cron message
+    function () -- Handler task to execute on cron message
+        -- Check data every cron interval
+        local reading = ao.data.get("temperature-sensor-1")
+        
+        if reading > 30 then
+            ao.send({
+                Target = "alert-handler",
+                Action = "alert",
+                Data = {
+                    reading = reading,
+                    timestamp = os.time()
+                }
+            })
+        end
+    end
+)
+Simple Monitoring Agent
+local Agent = {}
+
+
+Agent.config = {
+    dataSource = "temperature-sensor-1",
+    threshold = 30,
+    alertRecipient = "alert-handler"
+}
+
+
+function Agent.checkReading()
+    local reading = ao.data.get(Agent.config.dataSource)
+    
+    if reading > Agent.config.threshold then
+        ao.send({
+            Target = Agent.config.alertRecipient,
+            Action = "alert",
+            Data = {
+                source = Agent.config.dataSource,
+                reading = reading,
+                threshold = Agent.config.threshold,
+                timestamp = os.time()
+            }
+        })
+    end
+end
+
+
+-- Set up cron handler for autonomous monitoring
+Handlers.add(
+    "MonitoringCron",
+    Handlers.utils.hasMatchingTag("Action", "Cron"),
+    Agent.checkReading
+)
+
+
+-- Note: Process must be spawned with --cron flag and .monitor called
+-- Example: aos [myMonitoringAgent] --cron 5-minutes
+Prediction Agent with Machine Learning
+local PredictionAgent = {}
+local aolearn = require('aolearn')
+
+
+PredictionAgent.config = {
+    modelType = "knn", -- Using k-Nearest Neighbors algorithm
+    dataSource = "sensor-readings",
+    k = 5, -- Number of neighbors to consider
+    features = {"temperature", "humidity", "pressure"}
+}
+
+
+-- Initialize and train the model
+function PredictionAgent.initialize()
+    -- Load training data from permanent storage
+    local trainingData = ao.data.get(PredictionAgent.config.dataSource)
+    
+    -- Create and train KNN model
+    PredictionAgent.model = aolearn.knn.new({
+        k = PredictionAgent.config.k,
+        features = #PredictionAgent.config.features
+    })
+    
+    -- Train the model with historical data
+    PredictionAgent.model:train(trainingData.x, trainingData.y)
+    ao.log("Prediction model initialized and trained")
+end
+
+
+-- Make predictions based on new data
+function PredictionAgent.predict(newData)
+    -- Validate input
+    if not newData or #newData ~= #PredictionAgent.config.features then
+        return { error = "Invalid input data format" }
+    end
+    
+    -- Make prediction using the trained model
+    local prediction = PredictionAgent.model:predict(newData)
+    
+    -- Store the prediction and input for future model improvements
+    ao.data.append(PredictionAgent.config.dataSource .. "-predictions", {
+        input = newData,
+        prediction = prediction,
+        timestamp = os.time()
+    })
+    
+    return {
+        prediction = prediction,
+        confidence = PredictionAgent.model:confidence(),
+        timestamp = os.time()
+    }
+end
+
+
+-- Handle incoming prediction requests
+Handlers.add(
+    "PredictionRequest",
+    Handlers.utils.hasMatchingTag("Action", "predict"),
+    function(msg)
+        if msg.Data and msg.Data.features then
+            local result = PredictionAgent.predict(msg.Data.features)
+            ao.send({
+                Target = msg.From,
+                Action = "prediction-result",
+                Data = result
+            })
+        else
+            ao.send({
+                Target = msg.From,
+                Action = "error",
+                Data = { error = "Missing feature data" }
+            })
+        end
+    end
+)
+
+
+-- Set up periodic model retraining via cron
+Handlers.add(
+    "ModelRetraining",
+    Handlers.utils.hasMatchingTag("Action", "Cron"),
+    function()
+        PredictionAgent.initialize() -- Retrain with latest data
+        ao.log("Model retrained at " .. os.time())
+    end
+)
+
+
+-- Initialize the model when the agent starts
+PredictionAgent.initialize()
+
+
+-- Note: For daily retraining, spawn with: aos [myPredictionAgent] --cron 1-day
+FAQ
+Participation
+Q: Virtual or in-person? A: Fully virtual - workshops, office hours, Demo Day all online
+Q: Can I participate solo? A: Yes! Individual and team participation both encouraged
+Q: Under 18? A: Allowed with parental consent and documentation
+Q: Can I work on existing projects? A: Yes, but not eligible for prizes - only original hackathon work wins
+Technical
+Q: External APIs allowed? A: Yes, but agent must primarily run on AO infrastructure
+Q: What if my agent breaks during judging? A: Network issues considered, but code bugs impact your score
+Q: How to get test tokens? A: Provided to all participants with workshop instructions
+Q: How do I get test USDA tokens? A: Join AstroUSD Discord (https://discord.gg/QSn24QU4UE) and request test tokens for your project
+Prizes & Legal
+Q: Geographic restrictions? A: Yes, OFAC-sanctioned countries and members on the SDN list cannot receive prizes
+Q: Team prize splitting? A: Equal distribution among eligible members
+Q: Tax implications? A: Winners responsible for taxes, may need forms before distribution
+Q: What are USDA bonus prizes? A: Additional $500 USDA awarded per track for best integration of AstroUSD's stable asset
+CONTACT AND SUPPORT
+Discord: https://discord.gg/nD3zck3Pgk - Primary support channel
+AstroUSD Discord: https://discord.gg/QSn24QU4UE - For USDA integration support
+Registration: https://permahub.ar.io/#/hackathon AND https://lu.ma/go6pt5yn
+WHY BUILD ON AO?
+AO offers unique advantages for autonomous agents:
+* Permanence - Agents live forever on the Permaweb
+* True Autonomy - No centralized servers or dependencies
+* Composability - Easy interaction with other agents and processes
+* Scalability - Parallel processing enables complex behaviors
+* Economic Models - Built-in payment mechanisms
+* Censorship Resistance - Cannot be shut down by authorities
+LEGAL AND DISCLAIMERS
+No purchase necessary to enter. Participation in Hackathon subject to eligibility requirements. Hackathon is void where restricted or prohibited. Odds of winning depend on the number of eligible entries received. Participants represent and warrant that their submission is their original work, does not infringe on any third-party intellectual property rights, and that they have all necessary rights and permissions for any third-party materials used. Participants retain IP ownership but must use open source licenses and/or otherwise grant a perpetual, royalty-free license to use user generated content. Participants responsible for compliance with all applicable laws and regulations. Winners expressly responsible for own tax compliance and reporting. OFAC compliance required for prizes. Rule changes possible with notice. No offer or guarantee of participation or prizes. This document is for information only, no legal or financial advice.
+Geographic Restrictions: Cannot distribute prizes to: North Korea, Iran, Syria, Cuba, Russia, Belarus, the Crimea region of Ukraine, and any other jurisdiction subject to U.S., U.K., E.U., or U.N. sanctions. Team members must not appear on any sanctions lists, including OFAC's Specially Designated Nationals (SDN) List. Residents of Iran, North Korea, Cuba, Syria, Russia, Belarus, Myanmar, and other OFAC-sanctioned countries are not eligible for prizes.
+Sponsored by Forward Research, Inc. with additional support from AstroUSD

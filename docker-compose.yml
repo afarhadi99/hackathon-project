@@ -1,0 +1,76 @@
+services:
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:3000"
+    env_file:
+      - ./frontend/.env.example
+    environment:
+      - NEXT_PUBLIC_BACKEND_URL=http://localhost:8000
+    depends_on:
+      - backend
+
+  backend:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    env_file:
+      - ./backend/.env.example
+    environment:
+      - DATABASE_URL=postgresql+psycopg://postgres:postgres@db:5432/permapress
+      - AO_BRIDGE_URL=http://ao-bridge:8787
+      - IRYS_NODE_URL=https://node2.irys.xyz
+      - ARWEAVE_GATEWAY=https://arweave.net
+      - AO_APUS_PROCESS_ID=test
+      - AO_RANDAO_PROCESS_ID=test
+      - AO_ORBIT_PROCESS_ID=test
+      - FRONTEND_ORIGINS=http://localhost:3000
+    depends_on:
+      db:
+        condition: service_healthy
+      ao-bridge:
+        condition: service_started
+
+  ao-bridge:
+    build: ./ao-bridge
+    ports:
+      - "8787:8787"
+    environment:
+      - AOCONNECT_GATEWAY=https://ao-mainnet.arweave.net
+      - AOCONNECT_MU=fcoN_xJeisVsPXA-trzVAuIiqO3ydLQxM-L4XbrQKzY
+      - SERVICE_WALLET_JWK=/wallet.json
+      - AGENT_MODULE_TX=aos
+      - AGENT_SCRIPT_PATH=/agent.lua
+      - INBOX_SCRIPT_PATH=/inbox.lua
+      - SCHEDULER_PATH=/scheduler.lua
+      - IRYS_NODE_URL=https://node2.irys.xyz
+      - SCHEDULER_INTERVAL_MS=600000
+      - BACKEND_URL=http://backend:8000
+    volumes:
+      - ./ao-bridge/wallet.example.json:/wallet.json:ro
+      - ./agent/perma_press_agent.lua:/agent.lua:ro
+      - ./agent/inbox.lua:/inbox.lua:ro
+      - ./agent/scheduler.lua:/scheduler.lua:ro
+    depends_on:
+      db:
+        condition: service_healthy
+
+  db:
+    image: postgres:15
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: permapress
+    ports:
+      - "5432:5432"
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d permapress || exit 1"]
+      interval: 2s
+      timeout: 5s
+      retries: 30
+
+volumes:
+  db_data: {}
